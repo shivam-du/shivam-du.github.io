@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://shivam-du.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/01-uart-rtl-to-gdsii.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/02-chaotic-secure-communication.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/03-wide-bandgap-semiconductors.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/04-4-bit-processor.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/05-8-bit-alu.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/06-compact-mimo-antenna.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/07-traffic-light-controller.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/08-lightweight-payload-system.html</loc>
+  </url>
+  <url>
+    <loc>https://shivam-du.github.io/projects/09-digital-counter.html</loc>
+  </url>
+</urlset>
